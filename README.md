@@ -1,16 +1,21 @@
-## Hi there 👋
+# 🌸 Perfil de Chelsea Almada Gorrocino 🐾
 
-<!--
-**ibfk1024250131-glitch/ibfk1024250131-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### ✨ 12 años | 1ro de Secundaria | Estudiante del [Instituto Bilingüe Frida Kahlo](www.ibfk.edu.mx) ✨
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎨 Sobre mí
+¡Hola! Soy **Chelsea**. Me define una mezcla de tecnología, naturaleza y sonidos. Mi día ideal incluye un control de consola, una buena playlist y un gato ronroneando cerca. 
+
+---
+
+## 🐈 Mis Favoritos (The Core Four)
+
+*   **Música:** Mi escape diario. No importa el género, si tiene ritmo, está en mi playlist. 🎧
+*   **Gatos:** Los dueños del internet y de mi corazón. 🐱
+*   **Flores:** Me encanta el toque de color y paz que le dan a todo. 🌷
+*   **Videojuegos:** Siempre lista para una nueva partida o reto virtual. 🎮
+
+---
+
+
